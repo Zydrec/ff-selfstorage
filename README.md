@@ -2,7 +2,7 @@
 
 Vinewood Self Storage is located right under the Olympic Freeway in Los Santos, featuring 16 storage units along with 3 electrical rooms and 2 maintenance rooms. Whether you're building out a heist, creating custom storage systems, or just looking to add more life to your city, this interior fits a wide range of RP scenarios.
 
-This resource was made as a FiveForge release hence the ff. If you'd like the same resource renamed check out https://github.com/PYTN-Development/zydrec-selfstorage
+If you'd like an updated version check out @PYTN-Development fork: https://github.com/PYTN-Development/zydrec-selfstorage
 
 **Links:**  
 [Discord](http://discord.gg/kp5C6J47vj)  
